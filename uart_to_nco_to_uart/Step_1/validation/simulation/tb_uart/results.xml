@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1758112620" />
+    <testcase name="tb_uart" classname="tb_uart" file="/home/paul/Documents/projet_montee_skills/uart_to_nco_to_uart/Step_1/validation/simulation/tb_uart.py" lineno="23" time="0.6767687797546387" sim_time_ns="138810.0" ratio_time="205106.9791522081" />
+  </testsuite>
+</testsuites>

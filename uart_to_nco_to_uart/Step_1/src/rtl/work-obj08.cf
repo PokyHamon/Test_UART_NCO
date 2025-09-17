@@ -1,0 +1,19 @@
+v 4
+file . "uart_interface.vhd" "b0bec09b6daa9bb642572d4267e0d8a4e2c2de2d" "20250917101000.521":
+  entity olo_intf_uart at 21( 1051) + 0 on 33;
+  architecture rtl of olo_intf_uart at 62( 2745) + 0 on 34;
+file . "olo_intf_sync.vhd" "efb9d458e4452c716c4b9f162c2f3b2d10d15e77" "20250917100832.247":
+  entity olo_intf_sync at 23( 1161) + 0 on 25;
+  architecture struct of olo_intf_sync at 54( 2230) + 0 on 26;
+file . "olo_base_pkg_array.vhd" "2878fc7f2578890890133c078e22e9a92df38bce" "20250917100906.518":
+  package olo_base_pkg_array at 21( 1111) + 0 on 27 body;
+  package body olo_base_pkg_array at 81( 5200) + 0 on 28;
+file . "olo_base_pkg_attribute.vhd" "c1f79a321fc206663ee4a55c53f6ea83fd9b5adb" "20250917100812.394":
+  package olo_base_pkg_attribute at 22( 1169) + 0 on 23;
+  package body olo_base_pkg_attribute at 123( 4374) + 0 on 24;
+file . "olo_base_pkg_math.vhd" "7a9d5cbd2c21ca6ae09cacc285032f59eddb96b1" "20250917100916.845":
+  package olo_base_pkg_math at 22( 1104) + 0 on 29 body;
+  package body olo_base_pkg_math at 157( 4729) + 0 on 30;
+file . "olo_base_strobe_gen.vhd" "6c46f4cd5e976eeb5991af85295bbc2320bba990" "20250917100940.330":
+  entity olo_base_strobe_gen at 23( 1182) + 0 on 31;
+  architecture rtl of olo_base_strobe_gen at 52( 2189) + 0 on 32;
